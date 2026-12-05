@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "events": [
     {"id":"ez3eb6829aa5","name":"Aurea di Elvi Ratti","url":"https://e-zine.it/?s=Aurea%20di%20Elvi%20Ratti","startsAt":"2026-10-20T17:00","endsAt":"2027-01-10","category":"arts","venue":"via Boncompagni, 18","lat":41.90867,"lng":12.49515,"source":"ezine"},
     {"id":"ezc0e7951afd","name":"Oro Alchemico","url":"https://e-zine.it/?s=Oro%20Alchemico","startsAt":"2026-10-24T19:00","endsAt":"2026-12-08","category":"arts","venue":"Via dei Banchi Nuovi, 1","lat":41.89952,"lng":12.46752,"source":"ezine"},
@@ -25,6 +25,7 @@
     {"id":"ez3327bc196c","name":"Workshop di Cianotipia","url":"https://e-zine.it/?s=Workshop%20di%20Cianotipia","startsAt":"2026-12-05T10:00","category":"arts","venue":"Via Paola Falconieri 39","lat":41.87547,"lng":12.45251,"source":"ezine"},
     {"id":"ezee52574d1f","name":"Apollo dionisiaco. Il senso della bellezza dell’arte","url":"https://e-zine.it/?s=Apollo%20dionisiaco.%20Il%20senso%20della%20bellezza%20dell%E2%80%99arte","startsAt":"2026-12-05T15:00","category":"arts","venue":"Viale Castro Pretorio, 105","lat":41.90597,"lng":12.50829,"source":"ezine"},
     {"id":"ez85e38c1deb","name":"Omar Roma Amor. La donazione Omar Galliani","url":"https://e-zine.it/?s=Omar%20Roma%20Amor.%20La%20donazione%20Omar%20Galliani","startsAt":"2026-12-09","endsAt":"2027-01-10","category":"arts","venue":"Viale delle Belle Arti, 131","lat":41.91724,"lng":12.48253,"source":"ezine"},
+    {"id":"ezbcf1a7574f","name":"TEMPI MODERNI. Dialoghi tra scultura e design da indossare","url":"https://e-zine.it/?s=TEMPI%20MODERNI.%20Dialoghi%20tra%20scultura%20e%20design%20da%20indossare","startsAt":"2026-12-11T16:00","endsAt":"2027-01-17","category":"arts","venue":"Via Giulio Tarra, 64","lat":41.86482,"lng":12.4477,"source":"ezine"},
     {"id":"ez3a8e93ceba","name":"Giorgio Tura - Kamùn e Pitót","url":"https://e-zine.it/?s=Giorgio%20Tura%20-%20Kam%C3%B9n%20e%20Pit%C3%B3t","startsAt":"2026-12-11T18:00","endsAt":"2026-12-18","category":"arts","venue":"Via della Barchetta 13","lat":41.89606,"lng":12.46881,"source":"ezine"},
     {"id":"ez772cab775a","name":"Per Natale regala Natura in Pittura","url":"https://e-zine.it/?s=Per%20Natale%20regala%20Natura%20in%20Pittura","startsAt":"2026-12-13T17:00","category":"arts","venue":"via Suvereto 30","lat":41.95405,"lng":12.51722,"source":"ezine"}
   ]
