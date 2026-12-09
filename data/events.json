@@ -1,8 +1,7 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-09",
   "events": [
     {"id":"ez3eb6829aa5","name":"Aurea di Elvi Ratti","url":"https://e-zine.it/?s=Aurea%20di%20Elvi%20Ratti","startsAt":"2026-10-20T17:00","endsAt":"2027-01-10","category":"arts","venue":"via Boncompagni, 18","lat":41.90867,"lng":12.49515,"source":"ezine"},
-    {"id":"ezc0e7951afd","name":"Oro Alchemico","url":"https://e-zine.it/?s=Oro%20Alchemico","startsAt":"2026-10-24T19:00","endsAt":"2026-12-08","category":"arts","venue":"Via dei Banchi Nuovi, 1","lat":41.89952,"lng":12.46752,"source":"ezine"},
     {"id":"ez696f875c80","name":"WORK IN PROGRESS, Opus Perfectum..","url":"https://e-zine.it/?s=WORK%20IN%20PROGRESS%2C%20Opus%20Perfectum..","startsAt":"2026-10-25","endsAt":"2026-12-24","category":"arts","venue":"Via Gino Capponi n 50","lat":41.87479,"lng":12.51992,"source":"ezine"},
     {"id":"ezb30b0ec6b3","name":"Ho Fiutato il Mondo: Lamberto Pignotti & Co","url":"https://e-zine.it/?s=Ho%20Fiutato%20il%20Mondo%3A%20Lamberto%20Pignotti%20%26%20Co","startsAt":"2026-11-07T17:30","endsAt":"2026-12-12","category":"arts","venue":"Via di Ripetta 222","lat":41.90591,"lng":12.47563,"source":"ezine"},
     {"id":"eza0fe1807ed","name":"Vincenzo Scolamiero - Alla vista di certe piccole cose","url":"https://e-zine.it/?s=Vincenzo%20Scolamiero%20-%20Alla%20vista%20di%20certe%20piccole%20cose","startsAt":"2026-11-14T17:00","endsAt":"2027-01-07","category":"arts","venue":"Via Benzoni 13","lat":41.86921,"lng":12.48439,"source":"ezine"},
