@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "events": [
     {"id":"ez3eb6829aa5","name":"Aurea di Elvi Ratti","url":"https://e-zine.it/?s=Aurea%20di%20Elvi%20Ratti","startsAt":"2026-10-20T17:00","endsAt":"2027-01-10","category":"arts","venue":"via Boncompagni, 18","lat":41.90867,"lng":12.49515,"source":"ezine"},
     {"id":"ez696f875c80","name":"WORK IN PROGRESS, Opus Perfectum..","url":"https://e-zine.it/?s=WORK%20IN%20PROGRESS%2C%20Opus%20Perfectum..","startsAt":"2026-10-25","endsAt":"2026-12-24","category":"arts","venue":"Via Gino Capponi n 50","lat":41.87479,"lng":12.51992,"source":"ezine"},
@@ -25,6 +25,7 @@
     {"id":"ez4d137b375d","name":"Through Other People. Messengers from Harare","url":"https://e-zine.it/?s=Through%20Other%20People.%20Messengers%20from%20Harare","startsAt":"2026-12-12T18:00","endsAt":"2027-02-13","category":"arts","venue":"Via Piemonte, 69","lat":41.90729,"lng":12.49381,"source":"ezine"},
     {"id":"ezc6b21cfe78","name":"Ipogea, Forma del Silenzio","url":"https://e-zine.it/?s=Ipogea%2C%20Forma%20del%20Silenzio","startsAt":"2026-12-13T16:00","endsAt":"2027-01-07","category":"arts","venue":"Piazza Sant'Alessio","lat":41.88341,"lng":12.47922,"source":"ezine"},
     {"id":"ez772cab775a","name":"Per Natale regala Natura in Pittura","url":"https://e-zine.it/?s=Per%20Natale%20regala%20Natura%20in%20Pittura","startsAt":"2026-12-13T17:00","category":"arts","venue":"via Suvereto 30","lat":41.95405,"lng":12.51722,"source":"ezine"},
-    {"id":"ez290d1aee79","name":"Eternity di Ilian Rachov accende Via Margutta","url":"https://e-zine.it/?s=Eternity%20di%20Ilian%20Rachov%20accende%20Via%20Margutta","startsAt":"2026-12-18T18:00","endsAt":"2027-01-15","category":"arts","venue":"Via Margutta 90","lat":41.90862,"lng":12.47953,"source":"ezine"}
+    {"id":"ez290d1aee79","name":"Eternity di Ilian Rachov accende Via Margutta","url":"https://e-zine.it/?s=Eternity%20di%20Ilian%20Rachov%20accende%20Via%20Margutta","startsAt":"2026-12-18T18:00","endsAt":"2027-01-15","category":"arts","venue":"Via Margutta 90","lat":41.90862,"lng":12.47953,"source":"ezine"},
+    {"id":"ez358632dba0","name":"Per un mondo nuovo e migliore","url":"https://e-zine.it/?s=Per%20un%20mondo%20nuovo%20e%20migliore","startsAt":"2026-12-19T18:30","endsAt":"2027-01-15","category":"arts","venue":"Via Pancrazio Pfeiffer 24","lat":41.90173,"lng":12.4592,"source":"ezine"}
   ]
 }
