@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-16",
   "events": [
     {"id":"ez3eb6829aa5","name":"Aurea di Elvi Ratti","url":"https://e-zine.it/?s=Aurea%20di%20Elvi%20Ratti","startsAt":"2026-10-20T17:00","endsAt":"2027-01-10","category":"arts","venue":"via Boncompagni, 18","lat":41.90867,"lng":12.49515,"source":"ezine"},
     {"id":"ez696f875c80","name":"WORK IN PROGRESS, Opus Perfectum..","url":"https://e-zine.it/?s=WORK%20IN%20PROGRESS%2C%20Opus%20Perfectum..","startsAt":"2026-10-25","endsAt":"2026-12-24","category":"arts","venue":"Via Gino Capponi n 50","lat":41.87479,"lng":12.51992,"source":"ezine"},
@@ -20,6 +20,7 @@
     {"id":"ez3a8e93ceba","name":"Giorgio Tura - Kamùn e Pitót","url":"https://e-zine.it/?s=Giorgio%20Tura%20-%20Kam%C3%B9n%20e%20Pit%C3%B3t","startsAt":"2026-12-11T18:00","endsAt":"2026-12-18","category":"arts","venue":"Via della Barchetta 13","lat":41.89606,"lng":12.46881,"source":"ezine"},
     {"id":"ez4d137b375d","name":"Through Other People. Messengers from Harare","url":"https://e-zine.it/?s=Through%20Other%20People.%20Messengers%20from%20Harare","startsAt":"2026-12-12T18:00","endsAt":"2027-02-13","category":"arts","venue":"Via Piemonte, 69","lat":41.90729,"lng":12.49381,"source":"ezine"},
     {"id":"ezc6b21cfe78","name":"Ipogea, Forma del Silenzio","url":"https://e-zine.it/?s=Ipogea%2C%20Forma%20del%20Silenzio","startsAt":"2026-12-13T16:00","endsAt":"2027-01-07","category":"arts","venue":"Piazza Sant'Alessio","lat":41.88341,"lng":12.47922,"source":"ezine"},
+    {"id":"ezd57a111ecf","name":"Piazza San Cosimato si illumina","url":"https://e-zine.it/?s=Piazza%20San%20Cosimato%20si%20illumina","startsAt":"2026-12-16T17:00","endsAt":"2026-12-19","category":"arts","venue":"Piazza san Cosimato","lat":41.8878,"lng":12.47032,"source":"ezine"},
     {"id":"ez313e4fb82f","name":"La Divina Commedia tra mito e poesia. Le visioni di Ugo Attardi","url":"https://e-zine.it/?s=La%20Divina%20Commedia%20tra%20mito%20e%20poesia.%20Le%20visioni%20di%20Ugo%20Attardi","startsAt":"2026-12-16T18:00","endsAt":"2027-06-16","category":"arts","venue":"Via Flaminia, 79","lat":41.91481,"lng":12.47453,"source":"ezine"},
     {"id":"ez290d1aee79","name":"Eternity di Ilian Rachov accende Via Margutta","url":"https://e-zine.it/?s=Eternity%20di%20Ilian%20Rachov%20accende%20Via%20Margutta","startsAt":"2026-12-18T18:00","endsAt":"2027-01-15","category":"arts","venue":"Via Margutta 90","lat":41.90862,"lng":12.47953,"source":"ezine"},
     {"id":"ez358632dba0","name":"Per un mondo nuovo e migliore","url":"https://e-zine.it/?s=Per%20un%20mondo%20nuovo%20e%20migliore","startsAt":"2026-12-19T18:30","endsAt":"2027-01-15","category":"arts","venue":"Via Pancrazio Pfeiffer 24","lat":41.90173,"lng":12.4592,"source":"ezine"}
